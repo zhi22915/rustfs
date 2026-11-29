@@ -9881,6 +9881,7 @@ dependencies = [
  "aes-gcm",
  "anyhow",
  "apache-avro",
+ "arc-swap",
  "async-trait",
  "async_zip",
  "atoi 3.1.1",
